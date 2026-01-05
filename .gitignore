@@ -1,0 +1,17 @@
+# IntelliJ / IDE
+.idea/
+
+# ===== Backend (Spring Boot) =====
+ecom_backend/**/target/
+*.log
+
+# ===== Frontend (React) =====
+ecom_frontend/**/node_modules/
+ecom_frontend/**/build/
+ecom_frontend/**/dist/
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
